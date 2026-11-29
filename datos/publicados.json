@@ -431,6 +431,18 @@
    "sin_transcripcion": true
   },
   {
+   "id": "EOfcGUPmid0",
+   "titulo": "Circuito PLL",
+   "canal": "stephanie araque",
+   "duracion_min": 10.3,
+   "formato": "problemas_resueltos",
+   "nota": 0.8235,
+   "por_que": "Permite visualizar la resolución práctica de un ejercicio sencillo sobre circuitos PLL, facilitando la comprensión del tema.",
+   "para_quien": "Para ver un ejemplo práctico de PLL.",
+   "fecha": "2026-11-29",
+   "sin_transcripcion": true
+  },
+  {
    "id": "Ma4RRYy9xow",
    "titulo": "07 Circuitos Temporizadores | Configuraciones del 555  | VCO",
    "canal": "Jocatronix",
@@ -440,18 +452,6 @@
    "por_que": "Explica cómo analizar y calcular la frecuencia de un oscilador controlado por voltaje, comprobando los resultados con simulación.",
    "para_quien": "Para dominar el cálculo en circuitos VCO.",
    "fecha": "2026-10-02",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "DhgGK3JCeMs",
-   "titulo": "LAZO DE SEGUIMIENTO DE FASE (PLL)",
-   "canal": "Cristian Andrés Pazmiño",
-   "duracion_min": 6.8,
-   "formato": "problemas_resueltos",
-   "nota": 0.7644,
-   "por_que": "Resuelve un ejercicio práctico sobre un lazo de seguimiento de fase (PLL), analizando ganancias, voltajes y ángulos de error.",
-   "para_quien": "Para resolver problemas aplicados de PLL.",
-   "fecha": "2026-10-01",
    "sin_transcripcion": true
   }
  ],
