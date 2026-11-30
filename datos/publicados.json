@@ -1181,6 +1181,18 @@
    "sin_transcripcion": true
   },
   {
+   "id": "mjdKssAPtPs",
+   "titulo": "ROM – Solved Examples",
+   "canal": "Neso Academy",
+   "duracion_min": 8.3,
+   "formato": "problemas_resueltos",
+   "nota": 0.8087,
+   "por_que": "Permite aprender a calcular rangos de direcciones y secuencias de habilitación en chips ROM mediante ejemplos prácticos resueltos.",
+   "para_quien": "Para practicar con ejercicios resueltos de ROM",
+   "fecha": "2026-11-30",
+   "sin_transcripcion": true
+  },
+  {
    "id": "OxaYvJquPe0",
    "titulo": "Direct Memory Mapping – Solved Examples",
    "canal": "Neso Academy",
@@ -1525,18 +1537,6 @@
    "sin_transcripcion": true
   },
   {
-   "id": "cZVyHsw7wyA",
-   "titulo": "🔵10 Ejercicios Resueltos de ESFUERZO Normal, Simple en Tensión y Compresión | Mecánica de Materiales",
-   "canal": "Cesar Stark",
-   "duracion_min": 53.8,
-   "formato": "problemas_resueltos",
-   "nota": 0.9045,
-   "por_que": "Presenta diez ejercicios resueltos sobre esfuerzo normal simple en tensión y compresión para afianzar los conceptos fundamentales de la materia.",
-   "para_quien": "Para practicar el cálculo de esfuerzos normales.",
-   "fecha": "2026-10-03",
-   "sin_transcripcion": true
-  },
-  {
    "id": "W1h0oNxNI9E",
    "titulo": "ESFUERZO AXIAL. TEORÍA Y CONCEPTOS BÁSICOS DE RESISTENCIA DE MATERIALES 👨‍🏫",
    "canal": "Hugo E. Cabrera Cerna (HK Ingeniería)",
@@ -1546,6 +1546,18 @@
    "por_que": "Introduce los conceptos teóricos básicos y la formulación fundamental sobre el esfuerzo axial en resistencia de materiales.",
    "para_quien": "Para aprender resistencia desde cero.",
    "fecha": "2026-10-28",
+   "sin_transcripcion": true
+  },
+  {
+   "id": "zKma3zVK8kY",
+   "titulo": "RESISTENCIA DE MATERIALES - Esfuerzo y Deformación - Ejercicio No. 2",
+   "canal": "Wolf-Dieter Sorg Angulo",
+   "duracion_min": 15.0,
+   "formato": "problemas_resueltos",
+   "nota": 0.8592,
+   "por_que": "Muestra la aplicación práctica de la fórmula del esfuerzo simple a tracción o compresión en un ejercicio resuelto.",
+   "para_quien": "Para ver ejemplos de esfuerzo y deformación",
+   "fecha": "2026-11-30",
    "sin_transcripcion": true
   }
  ],
