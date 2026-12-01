@@ -1,11 +1,9 @@
 {
- "fecha": "2026-11-30 11:22",
+ "fecha": "2026-12-01 18:56",
  "busquedas": 90,
- "evaluados": 76,
- "publicados_nuevos": 2,
- "retirados": 1,
+ "evaluados": 91,
+ "publicados_nuevos": 0,
+ "retirados": 0,
  "errores": [],
- "avisos": [
-  "Descartado en la verificación final: 844fJsXTuQg"
- ]
+ "avisos": []
 }
