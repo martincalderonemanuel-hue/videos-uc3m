@@ -1,6 +1,18 @@
 {
  "MM-02": [
   {
+   "id": "RKAFRojSvuQ",
+   "titulo": "Clear Explanation of Euler Angles with Animation, Rotation and Cosine Matrices, and Python Code",
+   "canal": "Aleksandar Haber PhD",
+   "duracion_min": 19.6,
+   "formato": "teoria",
+   "nota": 0.957,
+   "por_que": "Aporta una explicación visual y práctica sobre los ángulos de Euler, matrices de rotación y código en Python aplicados a la cinemática.",
+   "para_quien": "Para comprender los ángulos de Euler con animaciones.",
+   "fecha": "2026-12-03",
+   "sin_transcripcion": true
+  },
+  {
    "id": "4eSp54LFCus",
    "titulo": "🔝ANÁLISIS Del Movimiento RELATIVO Por Medio De Ejes Rotatorios🔛[ACELERACIÓN DE CORIOLIS] FÁCIL",
    "canal": "Matcool",
@@ -22,18 +34,6 @@
    "por_que": "Explica la teoría de centros instantáneos de velocidad cero con ejemplos prácticos para la cinemática del cuerpo rígido.",
    "para_quien": "Para aprender los fundamentos y ejemplos del CIV0.",
    "fecha": "2026-10-14",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "l3JZuh44cfg",
-   "titulo": "Rigid Body Kinematics: Acceleration Analysis Example (Dynamics Tutorial)",
-   "canal": "Masoud Olia, Ph.D., PE",
-   "duracion_min": 18.8,
-   "formato": "problemas_resueltos",
-   "nota": 0.9473,
-   "por_que": "",
-   "para_quien": "",
-   "fecha": "2026-11-24",
    "sin_transcripcion": true
   }
  ],
@@ -1309,6 +1309,18 @@
    "sin_transcripcion": true
   },
   {
+   "id": "93wthL4vUtg",
+   "titulo": "Viga Isostática: reacciones, cortante y momento | Ejercicio resuelto paso a paso",
+   "canal": "Ingenieria con Claudio",
+   "duracion_min": 18.8,
+   "formato": "problemas_resueltos",
+   "nota": 0.9535,
+   "por_que": "Muestra la resolución paso a paso de una viga isostática, incluyendo el cálculo de reacciones, fuerzas cortantes y diagramas de momento flector.",
+   "para_quien": "Para aprender a resolver vigas isostáticas.",
+   "fecha": "2026-12-03",
+   "sin_transcripcion": true
+  },
+  {
    "id": "KJb2u1X-ICs",
    "titulo": "Step-by-Step Analysis of a Beam with Internal Hinges | Shear Force and Bending Moment Diagrams",
    "canal": "Dariel Verano",
@@ -1318,18 +1330,6 @@
    "por_que": "Muestra el análisis detallado para calcular reacciones y construir diagramas de esfuerzos en vigas con rótulas internas.",
    "para_quien": "Para dominar vigas con rótulas",
    "fecha": "2026-11-15",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "AdqNTmeKTUU",
-   "titulo": "Support Reactions of Simply Supported Beam | Numerical Problem Solved | Structural Analysis #tos",
-   "canal": "Unite Coaching (Civil Engineering Channel)",
-   "duracion_min": 11.6,
-   "formato": "problemas_resueltos",
-   "nota": 0.9445,
-   "por_que": "Muestra un problema numérico resuelto paso a paso para calcular las reacciones en los apoyos de una viga simplemente apoyada usando ecuaciones de equilibrio.",
-   "para_quien": "Para calcular reacciones en vigas fácilmente.",
-   "fecha": "2026-10-19",
    "sin_transcripcion": true
   }
  ],
