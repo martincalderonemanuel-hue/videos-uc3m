@@ -79603,5 +79603,665 @@
   "f": "2026-12-03",
   "n": 0.81,
   "d": null
+ },
+ "MM-02|kfUF03zV3ZI": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "MM-02|HOheNWhvPwc": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "MM-02|6DI77dgVOwM": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "TD-13|C5c3UjuOc9g": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "TD-05|G4pRW1HNSlQ": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "TD-05|B4NPzWrQs8c": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "TD-06|jVXcmL4HaiQ": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "TD-05|UrzrPRsppYw": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ED-01|q3xLvOsqhpo": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ED-02|4k2TkWt-GII": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-02|AeDGxBqE4Rs": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-04|6z87dCzgQoU": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-07|uN253YyTTN4": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ED-09|XNG4pOdq_q4": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ED-11|A8E6DbSD8Ck": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-06|A-2_HzsPwHA": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-06|q_Z7CeD6k0I": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ED-08|bFFyIF-u1-g": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-09|Q4VCsxbzius": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-02|iDpJtUov4VY": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-07|eViT5wKoN-Q": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-07|pSDHWkUZVVM": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-02|inwL_0vqM5Q": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-02|sypjdLm8IY8": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-07|jNmOm2NgT1Y": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-09|wOM6aTQ64Ps": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ED-09|QQJKNRuqXPo": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-02|ihsnQWp09zg": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|p9q2cMuxrCw": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|lNTZ54PwUxQ": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|3btQrLr48rA": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|ZDmA7s0BSTc": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|TikIJQbh2RQ": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|drZHNf5UdqY": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|squegESywTg": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|Pa_wh0_qZgY": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|CmnVr7XkEwQ": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|_pfp75fT4Ho": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|B7kDokneWHA": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|KuB0SOl4AfE": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|A6f_xSTScpw": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-05|DC-6c7whuUk": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|mtYCCQiZkf4": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|oQDDNqALQ1o": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|tdTRSU-E15Q": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "ME-05|-eYyeRZT08A": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "idioma no admitido"
+ },
+ "ME-09|r3UGow7kSCg": {
+  "f": "2026-12-04",
+  "n": null,
+  "d": "duración fuera de rango"
+ },
+ "MM-02|syexRbU_vp4": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "nivel no universitario"
+ },
+ "MM-02|sT52x83EWqI": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "MM-02|KRdHzigYgqI": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-03|tGX6deNW1PA": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-04|kC3jO6vTVvc": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-04|b-hKdYAKdEY": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-08|xb4uwj-vXYE": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-08|d6MbYhUCwkI": {
+  "f": "2026-12-04",
+  "n": 0.6765,
+  "d": "nota baja"
+ },
+ "TD-08|YQXt2lRLeDw": {
+  "f": "2026-12-04",
+  "n": 0.3372,
+  "d": "nota baja"
+ },
+ "TD-08|oTxjpc6t0U0": {
+  "f": "2026-12-04",
+  "n": 0.5095,
+  "d": "nota baja"
+ },
+ "TD-04|nQW0eYK7UF0": {
+  "f": "2026-12-04",
+  "n": 0.6348,
+  "d": "nota baja"
+ },
+ "TD-04|9aAZQ9-jcuY": {
+  "f": "2026-12-04",
+  "n": 0.4135,
+  "d": "nota baja"
+ },
+ "TD-07|He3n4GF--qg": {
+  "f": "2026-12-04",
+  "n": 0.7794,
+  "d": null
+ },
+ "TD-07|kjHfJp0XzLg": {
+  "f": "2026-12-04",
+  "n": 0.575,
+  "d": "nota baja"
+ },
+ "TD-08|kqU9y7XO5uI": {
+  "f": "2026-12-04",
+  "n": 0.6024,
+  "d": "nota baja"
+ },
+ "TD-11|aVko_ek5Wa0": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-11|lPpl5JCs75U": {
+  "f": "2026-12-04",
+  "n": 0.7573,
+  "d": null
+ },
+ "TD-12|EmZnL21I9Mk": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-12|t4rsIOESk3Y": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-13|DFQCxqnhEPU": {
+  "f": "2026-12-04",
+  "n": 0.8051,
+  "d": null
+ },
+ "TD-03|s8LGMpsCF0k": {
+  "f": "2026-12-04",
+  "n": 0.6642,
+  "d": "nota baja"
+ },
+ "TD-05|t-fpUJZ63-o": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-05|wjmt9D0TAAA": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-06|zHQ2KkHAeeM": {
+  "f": "2026-12-04",
+  "n": 0.2568,
+  "d": "nota baja"
+ },
+ "TD-11|uZ60eBBeG8A": {
+  "f": "2026-12-04",
+  "n": 0.6115,
+  "d": "nota baja"
+ },
+ "TD-12|S7r6xIPekO8": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-03|bGLjQ6B_0lQ": {
+  "f": "2026-12-04",
+  "n": 0.7969,
+  "d": null
+ },
+ "TD-03|DxX6XLEdcAw": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "TD-04|Vr_6bt8VseU": {
+  "f": "2026-12-04",
+  "n": 0.5309,
+  "d": "nota baja"
+ },
+ "TD-04|Owok-sUv1rM": {
+  "f": "2026-12-04",
+  "n": 0.4293,
+  "d": "nota baja"
+ },
+ "TD-04|NOHS4wwsAnM": {
+  "f": "2026-12-04",
+  "n": 0.455,
+  "d": "nota baja"
+ },
+ "ED-06|F03CpUQ6ljo": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-07|HGFGQ3D3iJ8": {
+  "f": "2026-12-04",
+  "n": 0.3947,
+  "d": "nota baja"
+ },
+ "ED-08|ZCRrECZe7YA": {
+  "f": "2026-12-04",
+  "n": 0.7078,
+  "d": null
+ },
+ "ED-08|LioitkXDfmA": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-09|h_kAcVuJEm0": {
+  "f": "2026-12-04",
+  "n": 0.4869,
+  "d": "nota baja"
+ },
+ "ED-11|e47phl83kw4": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-04|9MDx3cOd2ZA": {
+  "f": "2026-12-04",
+  "n": 0.4019,
+  "d": "nota baja"
+ },
+ "ED-04|xCg8znw2Xak": {
+  "f": "2026-12-04",
+  "n": 0.1735,
+  "d": "nota baja"
+ },
+ "ED-04|P86G_RPlMFg": {
+  "f": "2026-12-04",
+  "n": 0.3965,
+  "d": "nota baja"
+ },
+ "ED-06|jm0PGDSSBkI": {
+  "f": "2026-12-04",
+  "n": 0.4553,
+  "d": "nota baja"
+ },
+ "ED-07|pSzMLAt6vEE": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-08|MdEHh58-jmE": {
+  "f": "2026-12-04",
+  "n": 0.3866,
+  "d": "nota baja"
+ },
+ "ED-11|mRCefUKqaq8": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-11|-ZTekGoR8uQ": {
+  "f": "2026-12-04",
+  "n": 0.5165,
+  "d": "nota baja"
+ },
+ "ED-02|C3qnTz3sJ6M": {
+  "f": "2026-12-04",
+  "n": 0.4565,
+  "d": "nota baja"
+ },
+ "ED-04|yDtQRJpBqjc": {
+  "f": "2026-12-04",
+  "n": 0.5081,
+  "d": "nota baja"
+ },
+ "ED-07|TNNeiOKg5ZQ": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-07|gZsM6NqsBDE": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-07|UyZN9a9V_gE": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-09|yz0E4m6xFOc": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-04|2F6XGy2y_aY": {
+  "f": "2026-12-04",
+  "n": 0.7355,
+  "d": null
+ },
+ "ED-04|BCd_LMdiuO0": {
+  "f": "2026-12-04",
+  "n": 0.6276,
+  "d": "nota baja"
+ },
+ "ED-06|wx0NyUfpm48": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-06|UQJQGoVyPPs": {
+  "f": "2026-12-04",
+  "n": 0.53,
+  "d": "nota baja"
+ },
+ "ED-06|5PRuPVIjEcs": {
+  "f": "2026-12-04",
+  "n": 0.4943,
+  "d": "nota baja"
+ },
+ "ED-06|Hpdz-pE42es": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-07|dks5GO50qeg": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-07|EeYxCZezvp0": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-07|3rBpqzoW12o": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ED-08|mOoFIOecHuM": {
+  "f": "2026-12-04",
+  "n": 0.4865,
+  "d": "nota baja"
+ },
+ "ED-04|KWDn-WRiaW8": {
+  "f": "2026-12-04",
+  "n": 0.4606,
+  "d": "nota baja"
+ },
+ "ME-01|bhtOIxwtSpY": {
+  "f": "2026-12-04",
+  "n": 0.5836,
+  "d": "nota baja"
+ },
+ "ME-02|IgADOD1N6eI": {
+  "f": "2026-12-04",
+  "n": 0.7988,
+  "d": null
+ },
+ "ME-03|IwjFEZZLf_k": {
+  "f": "2026-12-04",
+  "n": 0.889,
+  "d": null
+ },
+ "ME-04|ZMU7sGe0mjk": {
+  "f": "2026-12-04",
+  "n": 0.5534,
+  "d": "nota baja"
+ },
+ "ME-04|WnKQvUFyunI": {
+  "f": "2026-12-04",
+  "n": 0.7325,
+  "d": null
+ },
+ "ME-02|DmdbiN5hR1w": {
+  "f": "2026-12-04",
+  "n": 0.795,
+  "d": null
+ },
+ "ME-02|_rtqZaQo5i0": {
+  "f": "2026-12-04",
+  "n": 0.887,
+  "d": null
+ },
+ "ME-03|fUJNMvy0plk": {
+  "f": "2026-12-04",
+  "n": 0.549,
+  "d": "nota baja"
+ },
+ "ME-05|C0K3dNyYmyw": {
+  "f": "2026-12-04",
+  "n": 0.6694,
+  "d": "nota baja"
+ },
+ "ME-05|b6bnymYg4c8": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ME-05|qSk3_nuvDbA": {
+  "f": "2026-12-04",
+  "n": 0.8167,
+  "d": null
+ },
+ "ME-07|pZgvzRL14RQ": {
+  "f": "2026-12-04",
+  "n": 0.4895,
+  "d": "nota baja"
+ },
+ "ME-07|K_X3uqpr1gg": {
+  "f": "2026-12-04",
+  "n": 0.4175,
+  "d": "nota baja"
+ },
+ "ME-09|v7VLD3X1cRM": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ME-09|vo8p_3oQkw4": {
+  "f": "2026-12-04",
+  "n": 0,
+  "d": "no cubre el tema"
+ },
+ "ME-10|skZ5YyAf5Uw": {
+  "f": "2026-12-04",
+  "n": 0.5186,
+  "d": "nota baja"
+ },
+ "ME-10|aTFuzFItMv0": {
+  "f": "2026-12-04",
+  "n": 0.3753,
+  "d": "nota baja"
+ },
+ "ME-10|6-UgditVvMI": {
+  "f": "2026-12-04",
+  "n": 0.646,
+  "d": "nota baja"
+ },
+ "ME-10|V0bSXqYIYP8": {
+  "f": "2026-12-04",
+  "n": 0.3899,
+  "d": "nota baja"
+ },
+ "ME-10|xRQtuOZGnqA": {
+  "f": "2026-12-04",
+  "n": 0.3683,
+  "d": "nota baja"
+ },
+ "ME-11|bMvxKLSFUa0": {
+  "f": "2026-12-04",
+  "n": 0.6401,
+  "d": "nota baja"
+ },
+ "ME-01|jnFE-i5K3kQ": {
+  "f": "2026-12-04",
+  "n": 0.899,
+  "d": null
+ },
+ "ME-01|xcVmlkdSTEg": {
+  "f": "2026-12-04",
+  "n": 0.7197,
+  "d": null
  }
 }
