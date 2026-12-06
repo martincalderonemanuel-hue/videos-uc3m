@@ -1,11 +1,9 @@
 {
- "fecha": "2026-12-05 10:37",
+ "fecha": "2026-12-06 10:18",
  "busquedas": 90,
- "evaluados": 61,
- "publicados_nuevos": 1,
+ "evaluados": 68,
+ "publicados_nuevos": 0,
  "retirados": 0,
  "errores": [],
- "avisos": [
-  "Gemini no explicó 1 vídeos; se publican sin explicación."
- ]
+ "avisos": []
 }
