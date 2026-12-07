@@ -547,18 +547,6 @@
  ],
  "TD-04": [
   {
-   "id": "ew0c4KTFAco",
-   "titulo": "numerical SFEE Heat exchanger turbine and nozzle | Thermodynamics numerical L-45 (N-27, 28)",
-   "canal": "Platinum Study Classes - Sandeep Patidar",
-   "duracion_min": 37.7,
-   "formato": "problemas_resueltos",
-   "nota": 0.9465,
-   "por_que": "Muestra cómo aplicar la ecuación de energía de flujo estacionario para resolver ejercicios numéricos que combinan múltiples dispositivos de ingeniería.",
-   "para_quien": "Para resolver problemas con múltiples dispositivos.",
-   "fecha": "2026-10-17",
-   "sin_transcripcion": true
-  },
-  {
    "id": "bjbfLk0kJxk",
    "titulo": "SFEE numerical steam turbine and compressor |Thermodynamics numerical | L42 (N21,22)",
    "canal": "Platinum Study Classes - Sandeep Patidar",
