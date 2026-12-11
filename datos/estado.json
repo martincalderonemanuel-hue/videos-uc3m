@@ -1,6 +1,6 @@
 {
  "MM-02": {
-  "siguiente": 39,
+  "siguiente": 29,
   "completado": "2026-12-04"
  },
  "MM-03": {
@@ -28,11 +28,11 @@
   "completado": "2026-12-10"
  },
  "EA-02": {
-  "siguiente": 19,
+  "siguiente": 24,
   "completado": "2026-11-29"
  },
  "EA-03": {
-  "siguiente": 19,
+  "siguiente": 24,
   "completado": "2026-11-29"
  },
  "EA-04": {
@@ -44,20 +44,20 @@
   "completado": "2026-12-08"
  },
  "EA-06": {
-  "siguiente": 17,
+  "siguiente": 22,
   "completado": "2026-11-29"
  },
  "EA-07": {
-  "siguiente": 16,
+  "siguiente": 20,
   "completado": "2026-11-29"
  },
  "EA-08": {
-  "siguiente": 9,
+  "siguiente": 13,
   "completado": "2026-12-01"
  },
  "TD-02": {
-  "siguiente": 21,
-  "completado": "2026-11-30"
+  "siguiente": 23,
+  "completado": "2026-12-11"
  },
  "TD-03": {
   "siguiente": 19,
@@ -84,8 +84,8 @@
   "completado": "2026-12-09"
  },
  "TD-09": {
-  "siguiente": 8,
-  "completado": "2026-12-03"
+  "siguiente": 21,
+  "completado": "2026-12-11"
  },
  "TD-10": {
   "siguiente": 19,
@@ -112,7 +112,7 @@
   "completado": "2026-12-04"
  },
  "ED-03": {
-  "siguiente": 7,
+  "siguiente": 12,
   "completado": "2026-12-03"
  },
  "ED-04": {
@@ -120,7 +120,7 @@
   "completado": "2026-12-06"
  },
  "ED-05": {
-  "siguiente": 7,
+  "siguiente": 12,
   "completado": "2026-12-03"
  },
  "ED-06": {
@@ -140,7 +140,7 @@
   "completado": "2026-12-06"
  },
  "ED-10": {
-  "siguiente": 6,
+  "siguiente": 10,
   "completado": "2026-12-03"
  },
  "ED-11": {
@@ -156,31 +156,31 @@
   "completado": "2026-12-09"
  },
  "ME-03": {
-  "siguiente": 14,
+  "siguiente": 15,
   "completado": "2026-11-26"
  },
  "ME-04": {
-  "siguiente": 16,
-  "completado": "2026-11-22"
+  "siguiente": 17,
+  "completado": "2026-12-11"
  },
  "ME-05": {
-  "siguiente": 13,
+  "siguiente": 14,
   "completado": "2026-11-24"
  },
  "ME-06": {
-  "siguiente": 11,
+  "siguiente": 12,
   "completado": "2026-11-27"
  },
  "ME-07": {
-  "siguiente": 21,
+  "siguiente": 1,
   "completado": "2026-12-04"
  },
  "ME-08": {
-  "siguiente": 2,
+  "siguiente": 3,
   "completado": "2026-12-03"
  },
  "ME-09": {
-  "siguiente": 19,
+  "siguiente": 1,
   "completado": "2026-12-04"
  },
  "ME-10": {
@@ -188,11 +188,11 @@
   "completado": "2026-12-06"
  },
  "ME-11": {
-  "siguiente": 18,
-  "completado": "2026-11-16"
+  "siguiente": 19,
+  "completado": "2026-12-11"
  },
  "ME-12": {
-  "siguiente": 15,
+  "siguiente": 16,
   "completado": "2026-11-19"
  }
 }

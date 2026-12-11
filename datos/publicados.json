@@ -367,15 +367,15 @@
    "sin_transcripcion": true
   },
   {
-   "id": "DOcswpeB9ts",
-   "titulo": "Sallen-Key Filter Analysis",
-   "canal": "Old Hack EE",
-   "duracion_min": 8.8,
-   "formato": "teoria",
-   "nota": 0.941,
-   "por_que": "Deriva la función de transferencia generalizada y las ecuaciones para la configuración paso bajo del filtro activo Sallen-Key.",
-   "para_quien": "Para comprender el análisis de filtros activos.",
-   "fecha": "2026-10-01",
+   "id": "HuebQ_LP6w4",
+   "titulo": "Filtros activos con topología: Multi-Feedback. Cálculos, diseños y simulación. Parte II",
+   "canal": "Intronic",
+   "duracion_min": 52.6,
+   "formato": "problemas_resueltos",
+   "nota": 0.9525,
+   "por_que": "Permite aprender el diseño, cálculo y simulación práctica en LTspice de filtros activos con topología Multi-Feedback para comprender su funcionamiento real.",
+   "para_quien": "Para diseñar y simular filtros activos.",
+   "fecha": "2026-12-11",
    "sin_transcripcion": true
   }
  ],
