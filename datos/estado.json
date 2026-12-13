@@ -60,7 +60,7 @@
   "completado": "2026-12-11"
  },
  "TD-03": {
-  "siguiente": 19,
+  "siguiente": 18,
   "completado": "2026-12-06"
  },
  "TD-04": {
@@ -100,15 +100,15 @@
   "completado": "2026-12-09"
  },
  "TD-13": {
-  "siguiente": 21,
+  "siguiente": 17,
   "completado": "2026-12-06"
  },
  "ED-01": {
-  "siguiente": 19,
+  "siguiente": 5,
   "completado": "2026-12-04"
  },
  "ED-02": {
-  "siguiente": 21,
+  "siguiente": 5,
   "completado": "2026-12-04"
  },
  "ED-03": {
@@ -116,19 +116,19 @@
   "completado": "2026-12-12"
  },
  "ED-04": {
-  "siguiente": 25,
+  "siguiente": 4,
   "completado": "2026-12-06"
  },
  "ED-05": {
-  "siguiente": 23,
-  "completado": "2026-12-03"
+  "siguiente": 27,
+  "completado": "2026-12-13"
  },
  "ED-06": {
   "siguiente": 25,
   "completado": "2026-12-07"
  },
  "ED-07": {
-  "siguiente": 19,
+  "siguiente": 4,
   "completado": "2026-12-05"
  },
  "ED-08": {
@@ -136,7 +136,7 @@
   "completado": "2026-12-07"
  },
  "ED-09": {
-  "siguiente": 19,
+  "siguiente": 4,
   "completado": "2026-12-06"
  },
  "ED-10": {
@@ -144,7 +144,7 @@
   "completado": "2026-12-12"
  },
  "ED-11": {
-  "siguiente": 23,
+  "siguiente": 4,
   "completado": "2026-12-04"
  },
  "ME-01": {
@@ -168,23 +168,23 @@
   "completado": "2026-12-12"
  },
  "ME-06": {
-  "siguiente": 16,
-  "completado": "2026-11-27"
+  "siguiente": 17,
+  "completado": "2026-12-13"
  },
  "ME-07": {
-  "siguiente": 4,
+  "siguiente": 10,
   "completado": "2026-12-04"
  },
  "ME-08": {
-  "siguiente": 6,
+  "siguiente": 12,
   "completado": "2026-12-03"
  },
  "ME-09": {
-  "siguiente": 4,
+  "siguiente": 9,
   "completado": "2026-12-04"
  },
  "ME-10": {
-  "siguiente": 19,
+  "siguiente": 5,
   "completado": "2026-12-06"
  },
  "ME-11": {
@@ -192,7 +192,7 @@
   "completado": "2026-12-11"
  },
  "ME-12": {
-  "siguiente": 19,
-  "completado": "2026-11-19"
+  "siguiente": 21,
+  "completado": "2026-12-13"
  }
 }

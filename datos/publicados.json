@@ -1551,6 +1551,18 @@
  ],
  "ME-09": [
   {
+   "id": "Wlhaua746-c",
+   "titulo": "¿Qué es la flexión pura? Derivación del esfuerzo por flexión",
+   "canal": "Ali Rodríguez Castellanos | Ingeniería Estructural",
+   "duracion_min": 39.0,
+   "formato": "teoria",
+   "nota": 0.9597,
+   "por_que": "Aporta una introducción intuitiva al concepto de flexión pura y explica paso a paso la derivación matemática de la ecuación del esfuerzo normal.",
+   "para_quien": "Para comprender la teoría y deducción de fórmulas.",
+   "fecha": "2026-12-13",
+   "sin_transcripcion": true
+  },
+  {
    "id": "1JxRingpBm0",
    "titulo": "Esfuerzos Causados por Flexión",
    "canal": "Ingeniería para Principiantes",
@@ -1563,27 +1575,15 @@
    "sin_transcripcion": true
   },
   {
-   "id": "EIwZEyxvfy8",
-   "titulo": "Flexión Pura - Cap 5: Tensiones Normales por flexión (ejemplo)",
-   "canal": "Ingeniería Elemental",
-   "duracion_min": 5.4,
+   "id": "k5c5Z7pSRNg",
+   "titulo": "¿CÓMO CALCULAR ESFUERZOS DE FLEXIÓN EN VIGAS?  EJER: F6-15,16,17 Y 18 MECÁNICA MATERIALES HIBBELER",
+   "canal": "PROFE JN El canal del ingeniero",
+   "duracion_min": 39.2,
    "formato": "problemas_resueltos",
-   "nota": 0.93,
-   "por_que": "Calcula paso a paso la tensión normal en las fibras de un elemento prismático sometido a flexión pura bajo un desarrollo ordenado.",
-   "para_quien": "Para calcular tensiones por flexión.",
-   "fecha": "2026-09-25",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "voWBmaqIGWg",
-   "titulo": "Problem 4.3 | Strength of Materials  | Beer & Johnston | Bending Stress | Max Moment in I-Beam",
-   "canal": "Inside Engineering",
-   "duracion_min": 10.3,
-   "formato": "problemas_resueltos",
-   "nota": 0.9102,
-   "por_que": "Muestra la resolución paso a paso de un problema clásico sobre flexión pura para determinar el momento máximo en una viga.",
-   "para_quien": "Para practicar cálculos de tensión por flexión en vigas.",
-   "fecha": "2026-11-03",
+   "nota": 0.9433,
+   "por_que": "Permite ver la aplicación práctica mediante la resolución detallada de ejercicios sobre el cálculo de esfuerzos de flexión en vigas.",
+   "para_quien": "Para practicar con ejercicios del libro Hibbeler.",
+   "fecha": "2026-12-13",
    "sin_transcripcion": true
   }
  ],
