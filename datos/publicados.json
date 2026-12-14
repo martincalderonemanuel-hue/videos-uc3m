@@ -139,15 +139,15 @@
    "sin_transcripcion": true
   },
   {
-   "id": "HPl4x_ZX_OM",
-   "titulo": "Teoría Máquinas y Mecanismos | Ecuaciones de Cierre/Ligadura, Velocidades y Aceleraciones (Básico)",
-   "canal": "hugo bonifasi",
-   "duracion_min": 41.3,
+   "id": "lln40Kpy-n8",
+   "titulo": "Polígono de velocidades de un mecanismo de seis barras, mediante SolidWorks",
+   "canal": "Sergio El Guapo",
+   "duracion_min": 30.0,
    "formato": "problemas_resueltos",
-   "nota": 0.9306,
-   "por_que": "Permite visualizar paso a paso la resolución de un ejercicio práctico que incluye grados de libertad, ecuaciones de cierre, velocidades y aceleraciones.",
-   "para_quien": "Para aprender con un ejemplo práctico y básico.",
-   "fecha": "2026-11-26",
+   "nota": 0.931,
+   "por_que": "Permite visualizar la resolución práctica de un polígono de velocidades en un mecanismo de seis barras utilizando herramientas de diseño asistido por computadora.",
+   "para_quien": "Para resolver problemas prácticos de cinemática.",
+   "fecha": "2026-12-14",
    "sin_transcripcion": true
   }
  ],
@@ -568,6 +568,18 @@
    "por_que": "Desarrolla un ejercicio práctico aplicando la primera ley de la termodinámica y conservación de masa en una tobera.",
    "para_quien": "Para resolver problemas prácticos en toberas.",
    "fecha": "2026-10-15",
+   "sin_transcripcion": true
+  },
+  {
+   "id": "wbVdYdZBXpQ",
+   "titulo": "Válvula de estrangulamiento | Balance de Energía",
+   "canal": "Básicos de Ingeniería",
+   "duracion_min": 25.5,
+   "formato": "problemas_resueltos",
+   "nota": 0.883,
+   "por_que": "Muestra paso a paso la aplicación del balance de energía en una válvula de estrangulamiento para hallar propiedades termodinámicas clave.",
+   "para_quien": "Para entender balances de energía aplicados.",
+   "fecha": "2026-12-14",
    "sin_transcripcion": true
   }
  ],
@@ -1003,15 +1015,15 @@
    "sin_transcripcion": true
   },
   {
-   "id": "hRK4Na6bwyg",
-   "titulo": "Multiplexor, residuos y el 74153: lo que cae del Tema 3 de FSD UNED",
-   "canal": "TE AYUDO CON LOS ESTUDIOS",
-   "duracion_min": 30.4,
+   "id": "ow1yUbDKa6g",
+   "titulo": "MULTIPLEXORES Y DEMULTIPLEXORES: el MUX como selector y cualquier función | Tec. de Computadores 09",
+   "canal": "Gradiente AI",
+   "duracion_min": 5.4,
    "formato": "teoria",
-   "nota": 0.9097,
-   "por_que": "Detalla el funcionamiento de los multiplexores y resuelve preguntas reales de examen para afianzar los circuitos combinacionales.",
-   "para_quien": "Para preparar exámenes de sistemas digitales.",
-   "fecha": "2026-11-13",
+   "nota": 0.918,
+   "por_que": "Explica el funcionamiento y la lógica detrás de los multiplexores y demultiplexores, mostrando su rol fundamental como selectores de datos en circuitos combinacionales.",
+   "para_quien": "Para dominar multiplexores y circuitos combinacionales.",
+   "fecha": "2026-12-14",
    "sin_transcripcion": true
   }
  ],
