@@ -229,6 +229,18 @@
  ],
  "EA-02": [
   {
+   "id": "hYyq18aZCr4",
+   "titulo": "Amplificador Diferencial BJT con Espejo de Corriente | Análisis DC y AC Paso a Paso (Modelo re)",
+   "canal": "Sken0409",
+   "duracion_min": 20.0,
+   "formato": "problemas_resueltos",
+   "nota": 0.978,
+   "por_que": "Permite aprender a resolver paso a paso un ejercicio completo de amplificador diferencial BJT polarizado con espejo de corriente siguiendo a Boylestad.",
+   "para_quien": "Para practicar el análisis práctico DC y AC.",
+   "fecha": "2026-12-19",
+   "sin_transcripcion": true
+  },
+  {
    "id": "b-1pc_LMXzA",
    "titulo": "Differential Amplifiers with Transistors (23-Transistors)",
    "canal": "Aaron Danner",
@@ -249,18 +261,6 @@
    "nota": 0.9104,
    "por_que": "Analiza cómo afectan las no idealidades, como tolerancias y desvíos, al funcionamiento de los amplificadores diferenciales con MOSFETs.",
    "para_quien": "Para entender no idealidades en circuitos.",
-   "fecha": "2026-10-02",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "93iPydsfD9M",
-   "titulo": "Análisis de los Amplificadores Diferenciales con MOSFETs: Rango de Entrada en Modo Común (ICMR)",
-   "canal": "Analizando Circuitos con Renato",
-   "duracion_min": 78.9,
-   "formato": "problemas_resueltos",
-   "nota": 0.8815,
-   "por_que": "Enseña de forma práctica el procedimiento para hallar el rango de entrada en modo común en amplificadores diferenciales con MOSFETs.",
-   "para_quien": "Para calcular el ICMR en MOSFETs.",
    "fecha": "2026-10-02",
    "sin_transcripcion": true
   }
