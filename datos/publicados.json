@@ -547,18 +547,6 @@
  ],
  "TD-04": [
   {
-   "id": "bjbfLk0kJxk",
-   "titulo": "SFEE numerical steam turbine and compressor |Thermodynamics numerical | L42 (N21,22)",
-   "canal": "Platinum Study Classes - Sandeep Patidar",
-   "duracion_min": 44.5,
-   "formato": "problemas_resueltos",
-   "nota": 0.9235,
-   "por_que": "Permite aprender a resolver problemas prácticos basados en la ecuación de energía de flujo estacionario aplicando casos de turbinas y compresores.",
-   "para_quien": "Para practicar cálculos en turbinas y compresores.",
-   "fecha": "2026-10-03",
-   "sin_transcripcion": true
-  },
-  {
    "id": "N-DCiIoUM8M",
    "titulo": "Conservación de energía en una tobera (primera ley de termodinámica en sistema abierto)",
    "canal": "Aprendiendo ingeniería",
