@@ -241,6 +241,18 @@
    "sin_transcripcion": true
   },
   {
+   "id": "z8f7iZei5cY",
+   "titulo": "Differential Amplifier Gain, CMRR, input impedance with Darlington Transistor",
+   "canal": "Engineering Prof.",
+   "duracion_min": 53.1,
+   "formato": "problemas_resueltos",
+   "nota": 0.963,
+   "por_que": "Explica el diseño y análisis de un amplificador diferencial con transistor Darlington, incluyendo ganancia, impedancia y CMRR.",
+   "para_quien": "Para dominar el análisis de circuitos amplificadores.",
+   "fecha": "2026-12-22",
+   "sin_transcripcion": true
+  },
+  {
    "id": "b-1pc_LMXzA",
    "titulo": "Differential Amplifiers with Transistors (23-Transistors)",
    "canal": "Aaron Danner",
@@ -250,18 +262,6 @@
    "por_que": "Realiza la deducción completa del diseño de un amplificador diferencial con transistores analizando sus ganancias.",
    "para_quien": "Para estudiar amplificadores diferenciales con transistores.",
    "fecha": "2026-10-01",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "eWRbtP_t6BU",
-   "titulo": "Análisis del Impacto las No Idealidades en los Amplificadores Diferenciales con MOSFETs",
-   "canal": "Analizando Circuitos con Renato",
-   "duracion_min": 72.9,
-   "formato": "problemas_resueltos",
-   "nota": 0.9104,
-   "por_que": "Analiza cómo afectan las no idealidades, como tolerancias y desvíos, al funcionamiento de los amplificadores diferenciales con MOSFETs.",
-   "para_quien": "Para entender no idealidades en circuitos.",
-   "fecha": "2026-10-02",
    "sin_transcripcion": true
   }
  ],
