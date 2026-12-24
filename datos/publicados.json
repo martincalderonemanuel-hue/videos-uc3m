@@ -1221,6 +1221,18 @@
  ],
  "ED-11": [
   {
+   "id": "thlbR-v6w6Q",
+   "titulo": "LA ALU: AND, OR, suma, resta, comparación (SLT) e indicadores Z, N, C y V | Tec. de Computadores 33",
+   "canal": "Gradiente AI",
+   "duracion_min": 6.6,
+   "formato": "teoria",
+   "nota": 0.9715,
+   "por_que": "Explica detalladamente el funcionamiento interno y la construcción bit a bit de una unidad aritmético-lógica (ALU) en los sistemas digitales.",
+   "para_quien": "Para comprender cómo calcula internamente un procesador.",
+   "fecha": "2026-12-24",
+   "sin_transcripcion": true
+  },
+  {
    "id": "QRnbjwBUW6c",
    "titulo": "PROM, PLA y PAL sin rodeos: Domina el Tema 4 de Sistemas Digitales en 25 min (UNED 2026) 🚀",
    "canal": "TE AYUDO CON LOS ESTUDIOS",
@@ -1242,18 +1254,6 @@
    "por_que": "Muestra cómo todas las piezas de un computador trabajan juntas mediante el recorrido ciclo a ciclo de un programa.",
    "para_quien": "Para ver el funcionamiento global de un computador.",
    "fecha": "2026-10-29",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "bVQdeO6JtJ8",
-   "titulo": "Electrónica Digital. Tema 10: Microprocesador W65C02S. Parte 1 de 2",
-   "canal": "Marcos' Notebook",
-   "duracion_min": 53.6,
-   "formato": "teoria",
-   "nota": 0.7035,
-   "por_que": "Introduce la estructura, registros internos y modos de direccionamiento del microprocesador W65C02S.",
-   "para_quien": "Para estudiar microprocesadores.",
-   "fecha": "2026-10-03",
    "sin_transcripcion": true
   }
  ],
