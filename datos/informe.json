@@ -1,11 +1,9 @@
 {
- "fecha": "2026-12-24 08:45",
- "busquedas": 85,
- "evaluados": 64,
+ "fecha": "2026-12-25 08:57",
+ "busquedas": 90,
+ "evaluados": 88,
  "publicados_nuevos": 1,
  "retirados": 0,
  "errores": [],
- "avisos": [
-  "YouTube: cuota diaria agotada; se continuará la próxima noche."
- ]
+ "avisos": []
 }

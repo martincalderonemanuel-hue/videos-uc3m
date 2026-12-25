@@ -1131,6 +1131,18 @@
  ],
  "ED-08": [
   {
+   "id": "aRCln9rzXcs",
+   "titulo": "ED33 · Máquina de estados paso a paso: diseño con flip-flops JK | Electrónica Digital",
+   "canal": "Guillermo Gerard: Videítos para mi futuro yo",
+   "duracion_min": 24.8,
+   "formato": "problemas_resueltos",
+   "nota": 0.984,
+   "por_que": "Permite aprender el diseño completo de circuitos secuenciales síncronos mediante un método paso a paso que va desde la descripción verbal hasta el esquema final.",
+   "para_quien": "Para aprender el diseño práctico con flip-flops JK.",
+   "fecha": "2026-12-25",
+   "sin_transcripcion": true
+  },
+  {
    "id": "uYHtp4Vip7A",
    "titulo": "MÁQUINAS DE ESTADOS FINITOS: Moore, Mealy y un semáforo en seis pasos | Tec. de Computadores 15",
    "canal": "Gradiente AI",
@@ -1152,18 +1164,6 @@
    "por_que": "Muestra la resolución paso a paso de un ejercicio de examen sobre detectores de secuencia con máquinas de Mealy y Moore.",
    "para_quien": "Para preparar exámenes de circuitos secuenciales.",
    "fecha": "2026-11-02",
-   "sin_transcripcion": true
-  },
-  {
-   "id": "3q4nVx97PkU",
-   "titulo": "Diseño de sistemas secuenciales. Sistemas digitales. Electrónica y Automática.",
-   "canal": "José-María López-Valles",
-   "duracion_min": 36.6,
-   "formato": "problemas_resueltos",
-   "nota": 0.8903,
-   "por_que": "Aborda el diseño de sistemas secuenciales y máquinas de estados finitos mediante conceptos previos y ejercicios de aplicación prácticos.",
-   "para_quien": "Para diseñar sistemas secuenciales paso a paso.",
-   "fecha": "2026-10-02",
    "sin_transcripcion": true
   }
  ],
